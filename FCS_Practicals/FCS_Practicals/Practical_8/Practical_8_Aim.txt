@@ -1,0 +1,23 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 8: Basic Linux Command Line Operations
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_8.sh - commands used
+
+AIM
+To learn the basic Linux command line operations for file management, directory navigation, file viewing and getting help about commands.
+
+REQUIREMENTS
+Ubuntu Linux and the terminal.
+
+THEORY
+The command line is the main way of working on a Linux server. pwd/ls/cd navigate; touch/mkdir/cp/mv/rm/rmdir manage files; cat/less/head/tail view files; man/whatis/--help give documentation.
+
+PROCEDURE
+Navigate, create ~/cli_lab/notes and data, create files with touch, copy/move/rename, view with cat/head/tail, read help, then clean up with rm and rmdir.
+
+RESULT
+Basic command line operations for navigation, file and directory management, file viewing and help were performed successfully.

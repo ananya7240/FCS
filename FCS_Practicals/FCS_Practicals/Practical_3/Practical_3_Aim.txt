@@ -1,0 +1,25 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 3: Directory Oriented Commands: pwd, cd, mkdir and rmdir
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_3.sh - commands used (shell script)
+
+AIM
+To execute the directory commands pwd, cd, mkdir and rmdir along with their options.
+
+REQUIREMENTS
+Ubuntu Linux and the terminal.
+
+THEORY
+pwd prints the current directory (-L logical, -P physical path). cd changes directory. mkdir creates directories (-p parents, -m mode, -v verbose). rmdir removes only empty directories (-p removes parents, -v verbose), so it is safer than rm -r. A symbolic link is a shortcut to another directory.
+
+PROCEDURE
+1. Create dir_lab and nested app/build/logs/2026 with mkdir -pvm 755.
+2. Make a symbolic link to /usr/share/doc, enter it and compare pwd -L and pwd -P.
+3. Try rmdir app (fails) and then rmdir -pv app/build/logs/2026.
+
+RESULT
+The commands pwd, cd, mkdir and rmdir were executed with their options. Nested directories were created with required permissions, logical and physical paths were compared and empty directories were removed safely.

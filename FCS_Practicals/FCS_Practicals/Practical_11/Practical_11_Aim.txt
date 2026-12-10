@@ -1,0 +1,23 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 11: Cloud Based Virtual Machine and Basic Linux Operations
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_11.sh - commands run on the cloud VM
+
+AIM
+To create and configure a cloud based virtual machine and perform basic Linux operations on it.
+
+REQUIREMENTS
+Computer or laptop, internet connection, web browser and an authorised Google Cloud account.
+
+THEORY
+A virtual machine is a software based computer. A cloud based VM is hosted on a cloud platform and used over the Internet. Here an Ubuntu VM is created using Google Cloud Compute Engine.
+
+PROCEDURE
+Open Google Cloud Console > Compute Engine > VM instances > Create instance. Name: cloud-lab-vm, OS: Ubuntu Linux, small machine type, default network. Click SSH and run the commands in Practical_11.sh.
+
+RESULT
+A cloud based Ubuntu VM was created and basic Linux operations (directories, files, memory, disk space, system information) were performed on it.

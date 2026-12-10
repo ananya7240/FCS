@@ -1,0 +1,27 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 2: Basic Linux Commands: Navigation, File Manipulation and Viewing
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_2.sh - commands used (shell script)
+
+AIM
+To use the basic Linux commands for moving around directories, copying, moving and removing files, viewing file contents and finding where a command is stored.
+
+REQUIREMENTS
+Ubuntu Linux (virtual machine or laptop) and the terminal.
+
+THEORY
+The Linux file system is a tree that starts at /. The shell (bash) reads and runs commands. ls and cd navigate; cp, mv and rm copy, move and delete; cat and less show file content; whereis and whatis give details about a command.
+
+PROCEDURE
+1. Create ~/linux_lab/docs with mkdir -p and cd into linux_lab.
+2. Create sample.txt using echo with > and >>; copy it with cp -v; rename with mv -v.
+3. View with cat -n and head.
+4. Use whereis ls.
+5. Clean up with rm -r.
+
+RESULT
+Navigation, file handling and file viewing commands were executed and their options studied. Files were created, copied, renamed and removed, and the location of a command was found with whereis.

@@ -1,0 +1,29 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 1: Linux Installation, GCC Compiler, Time Stamping and Makefile
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_1.c            - hello program (C)
+Practical_1_commands.sh  - all commands used
+makefile_lab/            - main.c, add.c, sub.c, mul.c, calc.h, Makefile
+
+AIM
+To install Linux on a VirtualBox virtual machine, and to compile and run C programs with GCC, check file time stamps and automate the build with a makefile.
+
+REQUIREMENTS
+HP Victus laptop with at least 8 GB RAM, Oracle VirtualBox, Ubuntu ISO file, GCC, make, terminal and an internet connection.
+
+THEORY
+Linux is a Unix-like open source kernel started by Linus Torvalds in 1991 (GNU GPL). GCC is the GNU Compiler Collection; a C program passes through preprocessing (.i), compilation to assembly (.s), assembling to object code (.o) and linking. Linux keeps three time stamps per file: access, modify and change time (seen with stat, set with touch). make reads a Makefile, compares time stamps and rebuilds only changed parts.
+
+PROCEDURE
+1. Install VirtualBox, create an Ubuntu 64-bit VM (4096 MB RAM, 20 GB VDI disk), attach the ISO and install Ubuntu, then install Guest Additions.
+2. Check GCC with gcc --version (sudo apt install build-essential if missing).
+3. Compile hello program: gcc Practical_1.c -o hello, run ./hello. Run the four stages separately with -E, -S, -c and linking.
+4. Use stat and touch -a / -m -t to read and change time stamps.
+5. Build makefile_lab (main.c, add.c, sub.c, mul.c, calc.h) with make; touch add.c and make again; make clean.
+
+RESULT
+Ubuntu was installed on VirtualBox and GCC was set up. A C program was compiled and run, the four compilation stages were checked, time stamps were read and changed with stat and touch, and a makefile was used to build the program automatically.

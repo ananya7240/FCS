@@ -1,0 +1,23 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 4: Basic and User Status Commands
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_4.sh - commands used (shell script)
+
+AIM
+To execute the basic and user status commands su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot and clear with their options.
+
+REQUIREMENTS
+Ubuntu Linux and the terminal.
+
+THEORY
+These commands show who is logged in, what privileges a user has and how the system is doing. su switches user, sudo runs a command as administrator, uname/uptime/free/hostname/date/cal report system state, and man/help/history/clear/reboot give help and terminal control.
+
+PROCEDURE
+Run whoami, id (-u, -un), who -H, tty, hostname, uname (-a, -r, -m), uptime (-p), free -h, date with a format string, cal, history, help and man. su, sudo, clear and reboot were studied with their options.
+
+RESULT
+The user status and system information commands were executed and their output studied.

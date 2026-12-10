@@ -1,0 +1,23 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 13: System Performance Monitoring in Linux
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_13.sh - commands used
+
+AIM
+To analyse the performance of a computer system by monitoring CPU utilisation, memory usage, disk activity and running processes with the Linux commands top, htop, vmstat, iostat and free.
+
+REQUIREMENTS
+Computer or laptop (or an Ubuntu virtual machine), Ubuntu Linux and the terminal.
+
+THEORY
+top shows running processes and CPU/memory use; htop is an interactive process viewer; vmstat shows processes, memory, swap, I/O and CPU; iostat shows CPU and disk I/O statistics (package sysstat); free shows memory and swap.
+
+PROCEDURE
+Run top (q exits), htop (F10 exits), vmstat and vmstat 2, iostat and iostat 2 (Ctrl+C stops), and free -h. Record observations.
+
+RESULT
+System performance was analysed using top, htop, vmstat, iostat and free.

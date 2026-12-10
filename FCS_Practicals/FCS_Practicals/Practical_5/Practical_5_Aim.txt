@@ -1,0 +1,26 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 5: Process Creation using fork(), exec() and wait()
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_5_fork.c, Practical_5_exec.c, Practical_5_wait.c
+
+AIM
+To write C programs that create and manage processes with the system calls fork(), exec() and wait(), and to study the parent child relationship and the life cycle of a process.
+
+REQUIREMENTS
+Ubuntu Linux, GCC compiler and the terminal.
+
+THEORY
+fork() copies the calling process and returns 0 in the child, the child's PID in the parent and a negative value on failure. exec() replaces the process image with a new program (same PID). wait() blocks the parent until a child ends and returns its exit status, preventing zombies. If the parent ends first, the child is adopted by init (PPID 1).
+
+PROCEDURE
+Compile each program with gcc -Wall <file>.c -o <name> and run it:
+1. Practical_5_fork.c - prints PID/PPID of parent and child.
+2. Practical_5_exec.c - child replaced by ls -l using execlp().
+3. Practical_5_wait.c - parent waits and reads child's exit code 42.
+
+RESULT
+Child processes were created with fork(), a process image was replaced with execlp() and the parent was synchronised with the child using wait().

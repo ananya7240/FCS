@@ -1,0 +1,23 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 12: Virtualization using Oracle VirtualBox
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_12.sh - commands run inside the VM
+
+AIM
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+REQUIREMENTS
+Computer or laptop, Oracle VirtualBox, Ubuntu Linux ISO file, minimum 4 GB RAM and an internet connection.
+
+THEORY
+Virtualization lets one physical computer run several virtual machines, each with its own OS, CPU share, RAM, storage and network. VirtualBox creates and runs such VMs. Layers: physical computer > VirtualBox > virtual machine > Ubuntu.
+
+PROCEDURE
+Install VirtualBox; New > name Ubuntu-Lab, Linux, Ubuntu (64-bit); 4096 MB RAM; 20 GB dynamically allocated VDI disk; start the VM with the Ubuntu ISO and install; then run Practical_12.sh inside the VM.
+
+RESULT
+A VM named Ubuntu-Lab was created with VirtualBox, Ubuntu was installed and basic operations were performed, demonstrating virtualization.

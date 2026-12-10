@@ -1,0 +1,23 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 7: Basic Git Operations
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_7.sh - Git commands used
+
+AIM
+To understand the basic idea of version control and to perform the Git operations of creating a repository, staging, committing and viewing the commit history.
+
+REQUIREMENTS
+Ubuntu Linux, Git and the terminal.
+
+THEORY
+Version control records changes to files so older versions can be restored. Git is distributed: every user has the full history. A file lives in the working directory, the staging area or the local repository.
+
+PROCEDURE
+git init; create files; git status; git add; git commit -m; edit a file and check git diff; commit again; view history with git log, --oneline and --stat.
+
+RESULT
+A Git repository was created, files were staged and committed, a change was checked with git diff and the history was viewed in different formats.

@@ -1,0 +1,26 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 9: GitHub Repository and Remote Synchronisation
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_9.sh - commands used (switch REMOTE to your GitHub URL)
+
+AIM
+To create and manage a GitHub repository and to synchronise a local repository with a remote repository using basic Git commands.
+
+REQUIREMENTS
+Ubuntu Linux, Git, a GitHub account, a Personal Access Token or SSH key, and an internet connection.
+
+THEORY
+GitHub hosts remote Git repositories. A local repo is linked to a remote (usually origin). git push uploads commits, git clone copies a repository, git fetch downloads without merging, git pull = fetch + merge. GitHub needs a PAT or SSH key, not a password.
+
+PROCEDURE
+1. Create an empty public repository github-sync-demo on GitHub.
+2. Local: git init, add, commit, git branch -M main, git remote add origin <URL>, git push -u origin main.
+3. git clone into cloned_project, change README.md, commit and push.
+4. In the original run git pull origin main.
+
+RESULT
+A remote repository was linked to a local repository. Changes were pushed, the repository was cloned and the changes made in the copy were pulled back, so both were synchronised.

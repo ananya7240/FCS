@@ -1,0 +1,25 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Ananya Kapila | Roll No: 2610990818 | Chitkara University
+
+PRACTICAL 10: Cloud Service Models: IaaS, PaaS and SaaS
+======================================================================
+
+FILES IN THIS FOLDER
+Practical_10.sh - commands run on the cloud VM
+
+AIM
+To understand the basic concepts of the cloud computing service models IaaS, PaaS and SaaS, and to perform a simple cloud based practical activity.
+
+REQUIREMENTS
+Computer or laptop, internet connection, web browser and a Google account.
+
+THEORY
+IaaS gives infrastructure (VMs, storage, network), e.g. Google Compute Engine, Amazon EC2. PaaS gives a platform to develop and deploy applications without managing servers, e.g. Google App Engine. SaaS gives ready-to-use software online, e.g. Gmail, Google Docs.
+
+PROCEDURE
+Part A (IaaS): create a VM cloud-lab in Google Compute Engine (Ubuntu), open SSH and run Practical_10.sh commands.
+Part B (PaaS): explore Google App Engine.
+Part C (SaaS): create, save and share a document in Google Docs.
+
+RESULT
+IaaS was shown by creating a cloud VM, and PaaS and SaaS were understood through an application platform and an online software service.
